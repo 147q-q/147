@@ -19,10 +19,10 @@ window.ARCHIVE_CONFIG = {
     subtitle: "致我们未完待续的青春 B 面",        // 副标题
     friendName: "老友",                          // 朋友的昵称（显示在副标题或信封氛围中）
     myName: "你的头号损友",                       // 你的署名
-    metDate: "2022-09-01T00:00:00",              // 相识起始时间（ISO 格式：YYYY-MM-DDTHH:mm:ss）
+    metDate: "2025-09-06T00:00:00",              // 相识起始时间（ISO 格式：YYYY-MM-DDTHH:mm:ss）
     nextMilestone: {
-      title: "相识五周年纪念日",                  // 点击顶部计时器展开的下一个里程碑
-      date: "2027-09-01T00:00:00"
+      title: "元旦快乐",                  // 点击顶部计时器展开的下一个里程碑
+      date: "2027-01-01T00:00:00"
     }
   },
 
@@ -64,8 +64,8 @@ window.ARCHIVE_CONFIG = {
     {
       id: "p01",
       src: "demo://01",
-      title: "第一次一起压马路",
-      date: "2022.09.18",
+      title: "第一次一起去游泳",
+      date: "2026.09.18",
       location: "学校后街夜市",
       tag: "初遇",
       story: "那天为了找一家其实早就关门了的烤冷面，俩路痴绕着后街走了整整三圈，最后蹲在马路牙子上吃了一碗巨辣的酸辣粉。"
