@@ -63,7 +63,7 @@ window.ARCHIVE_CONFIG = {
   photos: [
     {
       id: "p01",
-      src: "demo://01",
+      src: "assets/photos/01.jpg",
       title: "第一次一起去游泳",
       date: "2026.09.18",
       location: "学校后街夜市",
